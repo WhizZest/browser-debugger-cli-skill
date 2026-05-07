@@ -16,7 +16,7 @@ platform: Linux/macOS (native), Windows (WSL2 only)
 3. Install browser-debugger-cli globally in WSL2
 4. Start Chrome on Windows with remote debugging enabled:
    ```powershell
-   Start-Process chrome.exe --args '--remote-debugging-port=9222','--user-data-dir=C:\temp\chrome-profile'
+   Start-Process chrome.exe -ArgumentList '--remote-debugging-port=9222 --user-data-dir=C:\temp\chrome-profile'
    ```
 5. Connect from WSL2 using WebSocket URL:
    ```bash
